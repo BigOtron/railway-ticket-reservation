@@ -1,6 +1,6 @@
 # Railway Ticket Reservation & Waiting List Management System
 
-**Team:** Mutasaddilar | **Section:** 5
+**Team:** Mutasaddilar | **Section:** 4
 
 | Member | Student ID |
 |---|---|

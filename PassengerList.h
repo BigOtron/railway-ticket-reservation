@@ -1,14 +1,14 @@
 /* ============================================================
  * Project : Railway Ticket Reservation & Waiting List System
- * Team    : [TEAM NAME]
+ * Team    : Mutasaddilar
  * Section : 5
- * Members : [Member 1 Name] - [Student ID]
- *           [Member 2 Name] - [Student ID]
- *           [Member 3 Name] - [Student ID]
- *           [Member 4 Name] - [Student ID]
+ * Members :  Karimov Shermukhammad
+ *            Rahmatjonov Behruz
+ *            Idrisov Shohjahon
+ *            Faxriddinov Husniddin
  *
  * File    : PassengerList.h
- * Owner   : Member 1
+ * Owner   : Karimov Shermukhammad (U2510108)
  * Purpose : Doubly linked list of passenger records (declaration)
  * ============================================================ */
 

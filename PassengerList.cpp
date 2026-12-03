@@ -1,14 +1,14 @@
 /* ============================================================
  * Project : Railway Ticket Reservation & Waiting List System
- * Team    : [TEAM NAME]
- * Section : 5
- * Members : [Member 1 Name] - [Student ID]
- *           [Member 2 Name] - [Student ID]
- *           [Member 3 Name] - [Student ID]
- *           [Member 4 Name] - [Student ID]
+ * Team    : Mutasaddilar
+ * Section : 4
+ * Members : Karimov Shermukhammad
+ *           Rahmatjonov Behruz
+ *           Idrisov Shohjahon
+ *           Faxriddinov Husniddin
  *
  * File    : PassengerList.cpp
- * Owner   : Member 1
+ * Owner   : Karimov Shermukhammad
  * Purpose : Doubly linked list of passenger records (implementation)
  * ============================================================ */
 
