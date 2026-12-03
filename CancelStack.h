@@ -1,14 +1,14 @@
 /* ============================================================
- * Project : Railway Ticket Reservation & Waiting List System
- * Team    : [TEAM NAME]
- * Section : 5
- * Members : [Member 1 Name] - [Student ID]
- *           [Member 2 Name] - [Student ID]
- *           [Member 3 Name] - [Student ID]
- *           [Member 4 Name] - [Student ID]
+* Project : Railway Ticket Reservation & Waiting List System
+ * Team    : Mutasaddilar
+ * Section : 4
+ * Members : Karimov Shermukhammad - U2510108
+ *           Rahmatjonov Behruz    - U2510058
+ *           Idrisov Shohjahon     - U2510137
+ *           Faxriddinov Husniddin - U2510116
  *
  * File    : CancelStack.h
- * Owner   : Member 4
+ * Owner   : Idrisov Shohjahon
  * Purpose : LIFO cancelled-ticket history as a linked stack (declaration)
  * ============================================================ */
 
