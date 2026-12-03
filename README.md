@@ -120,8 +120,8 @@ Each list, queue and stack deletes all its nodes in its destructor. Temporary ar
 |---|---|---|
 | Shermukhammad | `PassengerList.h/.cpp` | Doubly linked list |
 | Behruz | `BookingSystem.h/.cpp` | Arrays, booking rules, search and sort |
-| Husniddin | `WaitingQueue.h/.cpp` and (suggested) `main.cpp` | Queue and menus |
-| Shohjahon | `CancelStack.h/.cpp` and (suggested) `Utils.h/.cpp` | Stack and input checks |
+| Husniddin | `WaitingQueue.h/.cpp` and  `main.cpp` | Queue and menus |
+| Shohjahon | `CancelStack.h/.cpp` and  `Utils.h/.cpp` | Stack and input checks |
 
 Everyone must be able to explain every module.
 
