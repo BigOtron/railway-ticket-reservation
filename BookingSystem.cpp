@@ -1,14 +1,14 @@
 /* ============================================================
  * Project : Railway Ticket Reservation & Waiting List System
- * Team    : [TEAM NAME]
- * Section : 5
- * Members : [Member 1 Name] - [Student ID]
- *           [Member 2 Name] - [Student ID]
- *           [Member 3 Name] - [Student ID]
- *           [Member 4 Name] - [Student ID]
+ * Team    : [Mutasaddilar]
+ * Section : 4
+ * Members : [Rahmatjonov Behruz] - [U2510058]
+ *           [Karimov Shermukhammad] - [U2510108]
+ *           [Idrisov Shohjahon] - [U2510137]
+ *           [Faxriddinov Husniddin] - [U2510116]
  *
  * File    : BookingSystem.cpp
- * Owner   : Member 2
+ * Owner   : Behruz Rahmatjonov
  * Purpose : Seats, booking, cancelling, searching, sorting (implementation)
  * ============================================================ */
 
