@@ -1,14 +1,14 @@
 /* ============================================================
  * Project : Railway Ticket Reservation & Waiting List System
- * Team    : Mutasaddilar
+ * Team    : [TEAM NAME]
  * Section : 5
- * Members : Faxriddinov Husniddin - U2510116
- *           Karimov Shermukhammad  - U2510108
- *           Rahmatjonov Behruz - U2510058
- *           Idrisov Shohjahon - U2510137
+ * Members : [Member 1 Name] - [Student ID]
+ *           [Member 2 Name] - [Student ID]
+ *           [Member 3 Name] - [Student ID]
+ *           [Member 4 Name] - [Student ID]
  *
  * File    : main.cpp
- * Owner   : U2510116 Faxriddinov Husniddin
+ * Owner   : Member 3 (suggested)
  * Purpose : Menus, messages and demo data
  * ============================================================ */
 
