@@ -1,14 +1,14 @@
 /* ============================================================
  * Project : Railway Ticket Reservation & Waiting List System
- * Team    : [TEAM NAME]
- * Section : 5
- * Members : [Member 1 Name] - [Student ID]
- *           [Member 2 Name] - [Student ID]
- *           [Member 3 Name] - [Student ID]
- *           [Member 4 Name] - [Student ID]
+ * Team    : Mutasaddilar
+ * Section : 4
+ * Members : Faxriddinov Husniddin - U2510116
+ *           Karimov Shermukhammad - U2510108
+ *           Idrisov Shohjahon - U2510137
+ *           Rahmatjonov Behruz - U2510058
  *
  * File    : WaitingQueue.h
- * Owner   : Member 3
+ * Owner   : U2510116 Faxriddinov Husniddin
  * Purpose : FIFO waiting list as a linked queue (declaration)
  * ============================================================ */
 

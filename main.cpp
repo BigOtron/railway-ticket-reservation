@@ -1,7 +1,7 @@
 /* ============================================================
  * Project : Railway Ticket Reservation & Waiting List System
  * Team    : Mutasaddilar
- * Section : 5
+ * Section : 4
  * Members : Faxriddinov Husniddin - U2510116
  *           Karimov Shermukhammad - U2510108
  *           Idrisov Shohjahon - U2510137
